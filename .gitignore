@@ -1,0 +1,11 @@
+data/
+archive/
+*.zip
+models/*.pkl
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.log
+.env
+venv/
+.vscode/
